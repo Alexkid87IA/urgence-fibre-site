@@ -1,0 +1,23 @@
+<!-- @dsCard group="Colors" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>.grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; } .chip { height: 64px; }</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-50)"></div><div class="meta"><span class="name">red-50</span><span class="hex">#FDECEA</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-100)"></div><div class="meta"><span class="name">red-100</span><span class="hex">#FBD8D4</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-400)"></div><div class="meta"><span class="name">red-400</span><span class="hex">#F0584F</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-600); box-shadow: inset 0 0 0 2px var(--uf-red-700)"></div><div class="meta"><span class="name">red-600 ★</span><span class="hex">#E1322C</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-700)"></div><div class="meta"><span class="name">red-700</span><span class="hex">#BF241F</span></div></div>
+    <div class="swatch"><div class="chip" style="background:var(--uf-red-800)"></div><div class="meta"><span class="name">red-800</span><span class="hex">#991B17</span></div></div>
+  </div>
+  <p class="small" style="margin:14px 0 0">★ <strong style="color:var(--fg2)">red-600</strong> = couleur primaire « urgence ». Réservée aux CTA, au logo et aux accents. red-700 = survol / pressé.</p>
+</div>
+</body>
+</html>

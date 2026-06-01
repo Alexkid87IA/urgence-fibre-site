@@ -1,0 +1,39 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  .btn { display:inline-flex; align-items:center; gap:8px; font-family:var(--font-body); font-weight:600; font-size:15px; border-radius:var(--radius-pill); padding:12px 22px; border:1.5px solid transparent; cursor:pointer; white-space:nowrap; }
+  .btn svg { width:18px; height:18px; }
+  .btn-primary { background:var(--accent); color:#fff; box-shadow:var(--shadow-accent); }
+  .btn-primary.is-hover { background:var(--accent-hover); }
+  .btn-primary.is-press { background:var(--accent-hover); transform:scale(0.98); }
+  .btn-primary.is-disabled { opacity:0.45; box-shadow:none; }
+  .btn-secondary { background:#fff; color:var(--uf-navy-900); border-color:var(--border-strong); }
+  .btn-secondary.is-hover { border-color:var(--uf-navy-900); }
+  .btn-ghost { background:transparent; color:var(--accent); padding-left:10px; padding-right:10px; }
+  .lbl { font-family:var(--font-mono); font-size:10px; color:var(--fg3); text-transform:uppercase; letter-spacing:0.06em; }
+  .stack { display:flex; flex-direction:column; gap:7px; align-items:flex-start; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="row" style="gap:22px; align-items:flex-start;">
+    <div class="stack"><button class="btn btn-primary"><i data-lucide="phone-call"></i>Être rappelé</button><span class="lbl">primary</span></div>
+    <div class="stack"><button class="btn btn-primary is-hover"><i data-lucide="phone-call"></i>Être rappelé</button><span class="lbl">hover</span></div>
+    <div class="stack"><button class="btn btn-primary is-press"><i data-lucide="phone-call"></i>Être rappelé</button><span class="lbl">pressed</span></div>
+    <div class="stack"><button class="btn btn-primary is-disabled"><i data-lucide="phone-call"></i>Être rappelé</button><span class="lbl">disabled</span></div>
+  </div>
+  <div class="row" style="gap:22px; margin-top:18px; align-items:flex-start;">
+    <div class="stack"><button class="btn btn-secondary"><i data-lucide="message-square"></i>Décrire ma panne</button><span class="lbl">secondary</span></div>
+    <div class="stack"><button class="btn btn-secondary is-hover"><i data-lucide="message-square"></i>Décrire ma panne</button><span class="lbl">hover</span></div>
+    <div class="stack"><button class="btn btn-ghost">Voir les tarifs<i data-lucide="arrow-right"></i></button><span class="lbl">ghost / lien</span></div>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

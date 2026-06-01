@@ -1,0 +1,28 @@
+<!-- @dsCard group="Spacing" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  .grid { display:flex; gap:16px; align-items:flex-end; }
+  .rad { display:flex; flex-direction:column; align-items:center; gap:8px; }
+  .rad .box { width:72px; height:56px; background:var(--uf-navy-50); border:1.5px solid var(--border-strong); }
+  .rad .tok { font-family:var(--font-mono); font-size:11px; color:var(--fg3); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="rad"><div class="box" style="border-radius:4px"></div><span class="tok">xs · 4</span></div>
+    <div class="rad"><div class="box" style="border-radius:8px"></div><span class="tok">sm · 8</span></div>
+    <div class="rad"><div class="box" style="border-radius:12px"></div><span class="tok">md · 12</span></div>
+    <div class="rad"><div class="box" style="border-radius:16px"></div><span class="tok">lg · 16</span></div>
+    <div class="rad"><div class="box" style="border-radius:24px"></div><span class="tok">xl · 24</span></div>
+    <div class="rad"><div class="box" style="border-radius:999px; width:96px"></div><span class="tok">pill</span></div>
+  </div>
+  <p class="small" style="margin:16px 0 0">Cartes & sections : <strong style="color:var(--fg2)">16px</strong>. Champs & petits boutons : <strong style="color:var(--fg2)">8–12px</strong>. Badges & boutons compacts : <strong style="color:var(--fg2)">pill</strong>.</p>
+</div>
+</body>
+</html>

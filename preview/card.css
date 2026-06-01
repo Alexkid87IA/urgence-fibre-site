@@ -1,0 +1,44 @@
+/* Shared frame for Design System preview cards.
+   Each card links ../colors_and_type.css then this file. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--uf-white);
+  font-family: var(--font-body);
+  color: var(--fg1);
+  -webkit-font-smoothing: antialiased;
+}
+.card {
+  padding: 22px 24px;
+}
+.card-dark {
+  background: var(--bg-dark);
+  color: #fff;
+}
+.row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.col { display: flex; flex-direction: column; }
+.mono-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--fg3);
+  text-transform: uppercase;
+}
+.swatch {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+.swatch .chip { height: 56px; }
+.swatch .meta {
+  padding: 7px 9px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.swatch .name { font-size: 12px; font-weight: 600; color: var(--fg1); }
+.swatch .hex { font-family: var(--font-mono); font-size: 11px; color: var(--fg3); }

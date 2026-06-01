@@ -1,0 +1,28 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  body { background:var(--bg-dark); }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; }
+  .stat { display:flex; flex-direction:column; gap:4px; }
+  .stat .n { font-family:var(--font-display); font-weight:900; font-size:34px; line-height:1; color:#fff; letter-spacing:-0.02em; }
+  .stat .n em { color:var(--accent); font-style:normal; }
+  .stat .l { font-size:13px; color:var(--fg-on-dark-2); }
+  .div { width:1px; background:rgba(255,255,255,0.12); }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="stat"><span class="n">24<em>h</em></span><span class="l">Délai d'intervention moyen</span></div>
+    <div class="stat"><span class="n">92<em>%</em></span><span class="l">Pannes résolues en &lt; 2 h</span></div>
+    <div class="stat"><span class="n">7<em>/7</em></span><span class="l">Disponible, jours fériés inclus</span></div>
+    <div class="stat"><span class="n">4,9<em>/5</em></span><span class="l">Note moyenne clients</span></div>
+  </div>
+</div>
+</body>
+</html>

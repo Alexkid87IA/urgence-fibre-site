@@ -1,0 +1,25 @@
+<!-- @dsCard group="Type" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  .scale-row { display:flex; align-items:baseline; gap:14px; padding:5px 0; border-bottom:1px solid var(--border); }
+  .scale-row:last-child { border-bottom:0; }
+  .scale-row .tok { font-family:var(--font-mono); font-size:11px; color:var(--fg3); width:104px; flex:0 0 104px; }
+  .scale-row .sample { font-family:var(--font-display); font-weight:700; color:var(--fg1); white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="scale-row"><span class="tok">5xl · 76</span><span class="sample" style="font-size:34px">Urgence</span></div>
+  <div class="scale-row"><span class="tok">4xl · 60</span><span class="sample" style="font-size:28px">Dépannage rapide</span></div>
+  <div class="scale-row"><span class="tok">2xl · 36</span><span class="sample" style="font-size:22px">Comment ça marche</span></div>
+  <div class="scale-row"><span class="tok">xl · 28</span><span class="sample" style="font-size:18px">Nos interventions</span></div>
+  <div class="scale-row"><span class="tok">md · 18</span><span class="sample" style="font-size:15px; font-weight:500; font-family:var(--font-body)">Texte lead de présentation</span></div>
+  <div class="scale-row"><span class="tok">base · 16</span><span class="sample" style="font-size:14px; font-weight:400; font-family:var(--font-body)">Paragraphe de corps courant</span></div>
+</div>
+</body>
+</html>

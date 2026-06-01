@@ -1,0 +1,31 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  .field { display:flex; flex-direction:column; gap:6px; }
+  .field label { font-size:13px; font-weight:600; color:var(--fg1); }
+  .input { display:flex; align-items:center; gap:9px; background:#fff; border:1.5px solid var(--border-strong); border-radius:var(--radius-sm); padding:11px 13px; }
+  .input svg { width:18px; height:18px; color:var(--fg3); }
+  .input input { border:0; outline:0; font-family:var(--font-body); font-size:15px; color:var(--fg1); width:100%; background:transparent; }
+  .input.is-focus { border-color:var(--accent); box-shadow:0 0 0 3px var(--focus-ring); }
+  .input.is-error { border-color:var(--accent); }
+  .err { font-size:12px; color:var(--accent); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="field"><label>Téléphone</label><div class="input is-focus"><i data-lucide="phone"></i><input value="06 12 34 56 78"></div></div>
+    <div class="field"><label>Code postal</label><div class="input"><i data-lucide="map-pin"></i><input placeholder="75011"></div></div>
+    <div class="field" style="grid-column:1 / -1;"><label>Type de panne</label><div class="input is-error"><i data-lucide="wifi-off"></i><input placeholder="Ex : plus de connexion depuis ce matin"></div><span class="err">Décrivez votre panne en quelques mots.</span></div>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>

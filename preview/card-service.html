@@ -1,0 +1,41 @@
+<!-- @dsCard group="Components" -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../colors_and_type.css">
+<link rel="stylesheet" href="card.css">
+<style>
+  body { background:var(--uf-surface); }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .svc { background:#fff; border:1px solid var(--border); border-radius:var(--radius-lg); padding:20px; box-shadow:var(--shadow-sm); }
+  .svc.hover { box-shadow:var(--shadow-md); transform:translateY(-2px); }
+  .ic { width:44px; height:44px; border-radius:var(--radius-md); background:var(--accent-tint); display:flex; align-items:center; justify-content:center; color:var(--accent); margin-bottom:14px; }
+  .ic svg { width:24px; height:24px; }
+  .svc h4 { margin:0 0 6px; font-family:var(--font-display); font-weight:700; font-size:18px; color:var(--fg1); }
+  .svc p { margin:0 0 12px; font-size:14px; line-height:1.5; color:var(--fg2); }
+  .price { font-family:var(--font-mono); font-size:13px; font-weight:600; color:var(--fg1); }
+  .price span { color:var(--fg3); font-weight:400; }
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="grid">
+    <div class="svc hover">
+      <div class="ic"><i data-lucide="wifi-off"></i></div>
+      <h4>Plus de connexion</h4>
+      <p>Diagnostic complet de votre ligne, box et raccordement. On localise la panne et on rétablit l'accès.</p>
+      <div class="price">dès 49 € <span>· devis avant intervention</span></div>
+    </div>
+    <div class="svc">
+      <div class="ic"><i data-lucide="cable"></i></div>
+      <h4>Raccordement fibre</h4>
+      <p>Tirage, soudure et mise en service de la fibre jusqu'à votre logement ou local pro.</p>
+      <div class="price">sur devis <span>· déplacement inclus</span></div>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+<script>lucide.createIcons();</script>
+</body>
+</html>
